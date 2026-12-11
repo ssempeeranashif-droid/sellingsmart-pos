@@ -16,7 +16,6 @@ body.recovery-page {
 
 .recovery-card {
     width: 100%;
-    max-width: 460px;
     padding: 40px 38px 28px;
     text-align: center;
     background: var(--white);
